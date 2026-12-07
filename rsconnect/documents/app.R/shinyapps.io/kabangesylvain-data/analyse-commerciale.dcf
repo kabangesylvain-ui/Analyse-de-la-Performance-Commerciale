@@ -1,0 +1,11 @@
+name: analyse-commerciale
+title:
+username: kabangesylvain-data
+account: kabangesylvain-data
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 18599432
+appGuid:
+bundleId: 12912773
+url: https://kabangesylvain-data.shinyapps.io/analyse-commerciale/
+version: 1
