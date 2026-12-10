@@ -306,7 +306,7 @@ shiny::runApp()
 
 Ou ouvrez `app.R` dans RStudio et cliquez sur **Run App**.
 
-**4. Ouvrir le tableau de bord** dans le navigateur, à l'adresse affichée dans la console (par défaut : http://127.0.0.1:xxxx).
+**4. Ouvrir le tableau de bord** dans le navigateur, à l'adresse https://kabangesylvain-data.shinyapps.io/analyse-commerciale/
 
 </details>
 
